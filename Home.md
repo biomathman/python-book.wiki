@@ -5,6 +5,7 @@ Known Typographical Errors in Version 3.0
 | 31   | References to page 5.1 should be to page 39 |
 | 67   | Extra apostrophe after underscore in first bullet |
 | 80   | Reference to page 11.1 (map) should be to page 98 |
+| 101  | First line table 12.1, $\vee$ should be $\wedge$  |
 
 
 

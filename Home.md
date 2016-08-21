@@ -8,5 +8,5 @@ Known Typographical Errors in Version 3.0
 | 101  | First line table 12.1, $\vee$ (or) should be $\wedge$  (and) |
 | 139  | Missing a space between 2 and or (exercise 3). |
 | 141  | in In[2], missing a semicolon before the for. |
-
+| 161  } in In[4], the very last line (with f(x)) should not be indented. |
 

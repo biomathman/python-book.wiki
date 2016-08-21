@@ -6,7 +6,7 @@ Known Typographical Errors in Version 3.0
 | 67   | Extra apostrophe after underscore in first bullet |
 | 80   | Reference to page 11.1 (map) should be to page 98 |
 | 101  | First line table 12.1, $\vee$ (or) should be $\wedge$  (and) |
-| 139  | Missing a space between 2 and or in exercise 3. |
-
+| 139  | Missing a space between 2 and or (exercise 3). |
+| 141  | in In[2], missing a semicolon before the for. |
 
 

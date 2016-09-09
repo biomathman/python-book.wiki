@@ -5,7 +5,7 @@ Known Typographical Errors in Version 3.0
 | 31   | References to page 5.1 should be to page 39 |
 | 67   | Extra apostrophe after underscore in first bullet |
 | 80   | Reference to page 11.1 (map) should be to page 98 |
-| 101  | First line table 12.1, $\vee$ (or) should be $\wedge$  (and) |
+| 101  | First line table 12.4, $\vee$ (or) should be $\wedge$  (and) |
 | 114  | Exercise 2, line 2, word "into" is spelled wrong. Exercise 8, third word, "gives" is spelled incorrectly. |
 | 139  | Missing a space between 2 and or (exercise 3). |
 | 141  | in In[2], missing a semicolon before the for. |

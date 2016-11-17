@@ -13,5 +13,6 @@ Known Typographical Errors in Version 3.0
 | 147  | Exercise 3(a) is missing an _i_ before the _sin_ term. |
 | 161  | in In[4], the very last line (with f(x)) should not be indented. |
 | 227  | in In[15], the last  line  should return "an"  and not "animal"  |
+| 285  | Exercise 31.1, "starting at x = 0, 0.0, 0.02," should be "starting at x = 0, 0.1, 0.02,"|
 | 449  | In In[1], the third line should be g=g.convert("L") and not g=Image.convert("L").|
 

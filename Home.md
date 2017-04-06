@@ -15,4 +15,5 @@ Known Typographical Errors in Version 3.0
 | 218  | Exercise 4 "four by four" should be "two by two."
 | 227  | in In[15], the last  line  should return "an"  and not "animal"  |
 | 285  | Exercise 31.1, "starting at x = 0, 0.0, 0.02," should be "starting at x = 0, 0.1, 0.02,"|
+| 384  | Line above In[6], the text "lstlisting" should be deleted |
 | 449  | In In[1], the third line should be g=g.convert("L") and not g=Image.convert("L").|

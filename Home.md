@@ -7,7 +7,7 @@ Known Typographical Errors in Version 3.0
 | 80   | Reference to page 11.1 (map) should be to page 98 |
 | 82   | The gamma function expression should be (n-1)!, not (n-1) |
 | 101  | First line table 12.4, $\vee$ (or) should be $\wedge$  (and) |
-| 114  | Exercise 2, line 2, word "into" is spelled wrong. Exercise 8, third word, "gives" is spelled incorrectly. |
+| 114  | Exercise 2, line 2, word "into" is spelled wrong. Exercise 9, third word, "gives" is spelled incorrectly. |
 | 139  | Missing a space between 2 and or (exercise 3). |
 | 141  | in In[2], missing a semicolon before the for. |
 | 147  | Exercise 3(c) is missing an _i_ before the _sin_ term. |

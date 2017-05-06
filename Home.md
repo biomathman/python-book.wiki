@@ -10,7 +10,7 @@ Known Typographical Errors in Version 3.0
 | 114  | Exercise 2, line 2, word "into" is spelled wrong. Exercise 8, third word, "gives" is spelled incorrectly. |
 | 139  | Missing a space between 2 and or (exercise 3). |
 | 141  | in In[2], missing a semicolon before the for. |
-| 147  | Exercise 3(a) is missing an _i_ before the _sin_ term. |
+| 147  | Exercise 3(c) is missing an _i_ before the _sin_ term. |
 | 161  | in In[4], the very last line (with f(x)) should not be indented. |
 | 218  | Exercise 4 "four by four" should be "two by two."
 | 227  | in In[15], the last  line  should return "an"  and not "animal"  |

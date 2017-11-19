@@ -1,8 +1,14 @@
-All of the issues listed below have been fixed in version 3.0.1.
-
 If the issue you are looking for is not listed please submit a new issue.
 
-Known Typographical Errors in Version 3.0
+Known errors in version 3.0.3:
+
+| Page | Description |
+|------|-------------|
+| 415  | Figure 40.6, label above figure on left should be f^2(x) for f(x)=ax(1-x) |
+
+
+
+Known Typographical Errors in Version 3.0. (All of the issues listed below have been fixed in version 3.0.1.)
 
 | Page | Description |
 |------|-------------|

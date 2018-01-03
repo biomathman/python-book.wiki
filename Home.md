@@ -4,6 +4,7 @@ Known errors in version 3.0.3:
 
 | Page | Description |
 |------|-------------|
+| 10   | line 5, after second code block, should be stored into variable x. |
 | 415  | Figure 40.6, label above figure on left should be f^2(x) for f(x)=ax(1-x) |
 
 

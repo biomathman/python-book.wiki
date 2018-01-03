@@ -4,7 +4,8 @@ Known errors in version 3.0.3:
 
 | Page | Description |
 |------|-------------|
-| 10   | line 5, after second code block, should be stored into variable x. |
+| 11   | 3nd par. in "Lines and Indentation", "has far" --> "how far" (TY DSRoy) | 
+| 10   | line 5, after second code block, should be stored into variable x. (TY DSRoy) |
 | 415  | Figure 40.6, label above figure on left should be f^2(x) for f(x)=ax(1-x) |
 
 
